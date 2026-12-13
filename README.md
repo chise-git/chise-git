@@ -1,4 +1,4 @@
-# Halo, aku Chise 
+# Halo, aku Faza rizky a 
 
  Lagi belajar **Python** dan **Machine Learning** dari dasar.
 Repo di sini sebagian besar catatan belajar, latihan, dan proyek kecil.
