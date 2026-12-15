@@ -20,6 +20,7 @@ Repo di sini sebagian besar catatan belajar, latihan, dan proyek kecil.
 
 ##  Rencana
 - [x] Dasar-dasar Python
+- [x] mengikuti pelatihan 
 - [ ] Analisis data dengan Pandas
 - [ ] Proyek ML pertama (prediksi sederhana)
 - [ ] Ikut kompetisi pemula di Kaggle
