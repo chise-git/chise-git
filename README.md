@@ -21,10 +21,10 @@ Repo di sini sebagian besar catatan belajar, latihan, dan proyek kecil.
 ##  Rencana
 - [x] Dasar-dasar Python
 - [x] mengikuti pelatihan 
-- [ ] Analisis data dengan Pandas
-- [ ] Proyek ML pertama (prediksi sederhana)
+- [x] Analisis data dengan Pandas
+- [x] Proyek ML pertama (prediksi sederhana)
 - [ ] Ikut kompetisi pemula di Kaggle
-- [ ] Mulai deep learning
+- [x] Mulai deep learning
 
 ##  Statistik GitHub
 ![Statistik GitHub](https://github-readme-stats.vercel.app/api?username=chise-git&show_icons=true&theme=default)
